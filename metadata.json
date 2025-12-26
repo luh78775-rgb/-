@@ -1,0 +1,7 @@
+{
+  "name": "Cinematic Gesture Christmas Tree",
+  "description": "A high-end 3D experience using Three.js and MediaPipe Hands. Control a particle-based photo cloud Christmas tree with hand gestures (Fist to fold, Open Palm to scatter, Pinch to zoom).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
